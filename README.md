@@ -18,7 +18,7 @@ fefefe
 - Maven Build Cache Extension 1.2.0 for faster incremental buildseezaeza
 - OpenTelemetry Maven Extension 1.50.0-alpha for build tracingfeferzfezdzadza
 - Spotless code formatting with Google Java Format (AOSP style)dddddddddddddddddddddddddddddddddddddddgrgdddd
-- GitHub Actions CI/CD with Oracle JDK 25dzdzdz
+- GitHub Actions CI/CD with Oracle JDK 25dzdzdzsssss
 
 **🔧 Developer Tools**
 - JShell integration for REPL developmentdzdzdzdzdzdzdzdzdzdzdzdzdzdz
