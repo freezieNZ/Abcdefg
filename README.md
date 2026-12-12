@@ -11,8 +11,7 @@ Modern Java 25 Maven template with best practices, testing excellence, and CI/CD
 **🧪 Modern Testing Stack**
 - JUnit 5, AssertJ, jqwik property testing, ArchUnit architecture testingrezggretfrgefgreddddeeee
 - Separated unit and integration tests with parallel execution
-
-**⚙️ Build & Quality**fezfezfez
+regtergegre
 - Maven Wrapper (no local Maven required)ss
 - Java Preview Features enabled (--enable-preview)eeeeeeeeeeeeeeeeeeeeeeeeehyht
 - Maven Build Cache Extension 1.2.0 for faster incremental builds000
