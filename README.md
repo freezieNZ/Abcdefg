@@ -14,7 +14,7 @@ Modern Java 25 Maven template with best practices, testing excellence, and CI/CD
 
 **⚙️ Build & Quality**fezfezfez
 - Maven Wrapper (no local Maven required)ss
-- Java Preview Features enabled (--enable-preview)eeeeeeeeeeeeeeeeeeeeeeeee
+- Java Preview Features enabled (--enable-preview)eeeeeeeeeeeeeeeeeeeeeeeeehyht
 - Maven Build Cache Extension 1.2.0 for faster incremental builds000
 - OpenTelemetry Maven Extension 1.50.0-alpha for build tracingsssss
 - Spotless code formatting with Google Java Format (AOSP style)dzdzzd
