@@ -20,7 +20,7 @@ dsdsdsds
 - Spotless code formatting with Google Java Format (AOSP style)dzdzzd
 - GitHub Actions CI/CD with Oracle JDK 25
 
-**🔧 Developer Tools**
+**🔧 Developer Tools**gtgtgtgtgt
 - JShell integration for REPL development
 - Java version management with jenv
 - Modularization ready with JPMS
