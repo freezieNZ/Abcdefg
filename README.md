@@ -13,7 +13,7 @@ Modern Java 25 Maven template with best practices, testing excellence, and CI/CD
 - Separated unit and integration tests with parallel execution
 dsdsdsds
 **⚙️ Build & Quality**fezfezfezdzdzdzdzdz
-- Maven Wrapper (no local Maven required)ezez
+- Maven Wrapper (no local Maven required)ezeze"e"
 - Java Preview Features enabled (--enable-preview)eeeeeeeeeeeeeeeeeeeeeeeeefdsfdsfdsfds
 - Maven Build Cache Extension 1.2.0 for faster incremental builds000sseeee
 - OpenTelemetry Maven Extension 1.50.0-alpha for build tracingdede
